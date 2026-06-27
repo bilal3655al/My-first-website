@@ -1,0 +1,21 @@
+body{
+     background-color: #EDE9FE;
+}
+h1{
+   color:red;
+}
+h3{
+   color: blue;
+}
+p{
+  color: indigo;
+}
+h1{
+   font-size: 40px;
+}
+p{
+  font-size: 20px;
+}
+h1{
+   text-align: center;
+}
